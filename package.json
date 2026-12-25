@@ -21,6 +21,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^5.0.0",
     "playwright": "1.63.0",
+    "postcss": "^8.5.32",
     "vite": "^7.1.0"
   }
 }
